@@ -1,6 +1,7 @@
 - [Home](Home)
-- config
-  - [Language](language)
-  - [Create Datapack Template](createDatapackTemplate)
-  - [Create File](createFile)
-  - [Score Operation](scoreOperation)
+- Create Datapack Template
+  - [カスタムテンプレートの作り方](customTemplate-ja)
+  - [How to CustomTemplate](customTemplate-en)
+- Create File
+  - [ファイルのテンプレートの設定方法](fileTemplate-ja)
+  - [How to set a file template](fileTemplate-en)
