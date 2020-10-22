@@ -1,0 +1,12 @@
+config
+  - [Language](#language)
+  - Create Datapack Template
+    - [Custom Template](#customTemplate)
+  - Create File
+    - [File Template](#fileTemplate)
+  - Score Operation
+    - [Force Input Type](#forceInputType)
+    - [Prefix](#prefix)
+    - [Objective](#objective)
+    - [Response](#response)
+    - [Temp](#temp)
