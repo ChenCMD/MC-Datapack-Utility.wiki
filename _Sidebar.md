@@ -1,7 +1,7 @@
 - [Home](Home)
 - Create Datapack Template
   - [カスタムテンプレートの作り方](customTemplate-ja)
-  - [How to CustomTemplate](customTemplate-en)
+  - [How to create CustomTemplate](customTemplate-en)
 - Create File
   - [ファイルのテンプレートの設定方法](fileTemplate-ja)
-  - [How to set a file template](fileTemplate-en)
+  - [How to set a FileTemplate](fileTemplate-en)
