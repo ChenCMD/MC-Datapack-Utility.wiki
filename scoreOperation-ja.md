@@ -7,7 +7,7 @@
 
 ### 1. 式の入力
 
-ここで記述する式は[後述する規則](http://github.com/ChenCMD/MC-Datapack-Utility/wiki/_new#%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E3%81%93%E3%81%A8)に則らなければならない.
+ここで記述する式は[後述する規則](http://github.com/ChenCMD/MC-Datapack-Utility/wiki/scoreOperation-ja#%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E3%81%93%E3%81%A8)に則らなければならない.
 
 設定の `mcdutil.scoreOperation.forceInputType` によって手順が変化する.
 * **`Default`**(デフォルト)  
