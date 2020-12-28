@@ -5,3 +5,5 @@
 - Create File
   - [ファイルのテンプレートの設定方法](fileTemplate-ja)
   - [How to set a FileTemplate](fileTemplate-en)
+- Converting Formulas to Score Operation
+  - [変換のやり方](scoreOperation-ja)
