@@ -7,7 +7,7 @@
 
 ### 1. 式の入力
 
-ここで記述する式は[後述する規則](scoreOperation-ja#%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E3%81%93%E3%81%A8)に則らなければならない.
+ここで記述する式は[後述する規則](scoreOperation-ja#注意すべきこと)に則らなければならない.
 
 設定の `mcdutil.scoreOperation.forceInputType` によって手順が変化する.
 * **`Default`**(デフォルト)  
@@ -119,15 +119,31 @@
 #### 再帰的に呼び出しを行うと処理が終わらなくなってしまうので注意すること
 
 ## 設定項目
-|項目                                          |デフォルト |
-|:--------------------------------------------:|:---------:|
-|`mcdutil.scoreOperation.prefix`               |`$MCDUtil_`|
-|`mcdutil.scoreOperation.objective`            |`_`        |
-|`mcdutil.scoreOperation.temp`                 |`Temp_`    |
-|`mcdutil.scoreOperation.forceInputType`       |`Default`  |
-|`mcdutil.scoreOperation.isAlwaysSpecifyObject`|`true`     |
-|`mcdutil.scoreOperation.valueScale`           |`1`        |
 
-## おわりに
-分からないことがあれば, [作者TwitterにDM](http://twitter.com/messages/compose?recipient_id=1177985970009858048)を下さい.  
-もしくは共同開発者であるChen氏へご連絡下さい.
+### `mcdutil.scoreOperation.prefix` (デフォルト: `$MCDUtil_` )
+
+_Extension_ 側で作成した _Score Holder_ が見返した時に識別しやすくなる.
+
+### `mcdutil.scoreOperation.objective` (デフォルト: `_` )
+
+数字や, `mcdutil.scoreOperation.isAlwaysSpecifyObject` が `false` 時の文字の _Score Objective_ となる.
+
+### `mcdutil.scoreOperation.temp` (デフォルト: `Temp_` )
+
+一時的に演算が保存される _Score Holder_ の識別をしやすくする.
+
+### `mcdutil.scoreOperation.forceInputType` (デフォルト: `Default` )
+
+変換元の式を入力する手段を指定する.
+
+### `mcdutil.scoreOperation.isAlwaysSpecifyObject` (デフォルト: `true` )
+
+文字の _Score Objective_ が, `true` なら文字ごとに指定し, `false` なら `mcdutil.scoreOperation.objective` となる.
+
+### `mcdutil.scoreOperation.customOperate`
+
+[ここ](scoreOperation-ja#新しい演算子の追加)で用いる
+
+### `mcdutil.scoreOperation.valueScale` (デフォルト: `1`)
+
+いろいろな項の拡大を行う. (~~恩恵は感じられにくい~~)
